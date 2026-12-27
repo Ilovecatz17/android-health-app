@@ -1,6 +1,6 @@
 # android health app by claude
-#it wanted it to be called baseline so yea
-#heres what claude says about it
+it wanted it to be called baseline so yea
+heres what claude says about it
 
 An Apple Health-style dashboard for Android 14+, including GrapheneOS. It reads and writes
 Health Connect, and compares each reading with your own last 28 days. GPL-3.0-only.
