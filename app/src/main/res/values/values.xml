@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baseline</string>
+    <color name="bg">#EEF2F3</color>
+    <color name="icon_bg">#0B3B45</color>
+    <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">#00697A</item>
+    </style>
+</resources>

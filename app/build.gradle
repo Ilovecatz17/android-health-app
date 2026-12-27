@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'app.baseline.health'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'app.baseline.health'
+        minSdk 34
+        targetSdk 35
+        versionCode 6
+        versionName '2.0.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+// No dependencies: Health Connect is part of the Android 14+ framework.
